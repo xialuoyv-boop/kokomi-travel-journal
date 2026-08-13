@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1c2c" />
+    <meta
+      name="description"
+      content="心海的旅行手记：一个非商业同人 AI 角色陪伴产品原型。"
+    />
+    <title>心海的旅行手记 | 互动演示</title>
+    <link rel="icon" href="./assets/kokomi-pet.png" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="experience">
+      <div class="backdrop" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <button class="brand" id="homeButton" type="button" aria-label="回到心海小屋">
+          <span>心海的旅行手记</span>
+          <strong id="viewTitle">心海小屋</strong>
+        </button>
+        <div class="mode"><i></i>静态互动演示</div>
+        <button class="icon-button" id="resetButton" type="button" title="重置体验" aria-label="重置体验">↻</button>
+      </header>
+
+      <aside class="character" aria-hidden="true">
+        <img src="./assets/kokomi-pet.png" alt="" />
+      </aside>
+
+      <section class="room view is-active" data-view="room" aria-label="体验入口">
+        <div class="room-copy">
+          <span>A QUIET CORNER ON YOUR DESKTOP</span>
+          <h1>如果你喜欢的二次元角色住进桌面</h1>
+          <p>她会陪你说话、回应信件，也会带着你的期待完成一段短途远行。</p>
+        </div>
+        <nav class="room-nav" aria-label="选择体验">
+          <button type="button" data-open="chat"><span>◌</span><strong>陪伴</strong></button>
+          <button type="button" data-open="letter"><span>✦</span><strong>写信</strong></button>
+          <button type="button" data-open="journey"><span>⌁</span><strong>远行</strong></button>
+          <button type="button" data-open="journal"><span>◇</span><strong>手记</strong></button>
+        </nav>
+      </section>
+
+      <section class="panel view" data-view="chat" aria-label="陪伴对话">
+        <button class="close-button" type="button" data-home aria-label="收起当前页面">×</button>
+        <div class="panel-inner chat-panel">
+          <div class="section-heading"><span>COMPANION</span><h2>坐下来，说几句话</h2></div>
+          <div class="messages" id="messages" aria-live="polite"></div>
+          <div class="prompts" id="quickPrompts"></div>
+          <form class="composer" id="chatForm">
+            <input id="chatInput" autocomplete="off" placeholder="也可以写下自己的话" aria-label="对心海说的话" />
+            <button type="submit" aria-label="发送">↑</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="panel view" data-view="letter" aria-label="潮汐信箱">
+        <button class="close-button" type="button" data-home aria-label="收起当前页面">×</button>
+        <div class="panel-inner letter-panel">
+          <div class="section-heading"><span>TIDAL LETTERS</span><h2>写一封会有回音的信</h2></div>
+          <div id="letterStage"></div>
+        </div>
+      </section>
+
+      <section class="panel view" data-view="journey" aria-label="短途远行">
+        <button class="close-button" type="button" data-home aria-label="收起当前页面">×</button>
+        <div class="panel-inner journey-panel">
+          <div class="section-heading"><span>SHORT JOURNEY</span><h2>把一张短笺放进行囊</h2></div>
+          <div id="journeyStage"></div>
+        </div>
+      </section>
+
+      <section class="panel view" data-view="journal" aria-label="旅行手记">
+        <button class="close-button" type="button" data-home aria-label="收起当前页面">×</button>
+        <div class="panel-inner journal-panel">
+          <div class="section-heading"><span>TRAVEL JOURNAL</span><h2>那些慢慢积累下来的片段</h2></div>
+          <div class="journal-grid">
+            <figure>
+              <img src="./assets/watching-sea.png" alt="海边旧车站" />
+              <figcaption><strong>海边旧车站</strong><span>雨后 · 贝壳 · 一封回信</span></figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/watering-flowers.png" alt="窗边浇花" />
+              <figcaption><strong>留在小屋的下午</strong><span>花香 · 潮声 · 柔和日光</span></figcaption>
+            </figure>
+            <article class="collection">
+              <span>COLLECTION</span>
+              <strong id="collectionCount">1 段见闻</strong>
+              <p>完整产品会继续记录远行、照片、信件、纪念物与角色关系的变化。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>所有体验仅保存在当前页面，不连接私人记忆、语音服务或开发工具</span>
+        <span>非官方 · 非商业同人原型 · 与米哈游无官方关联</span>
+      </footer>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>
