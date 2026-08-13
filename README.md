@@ -7,6 +7,10 @@
 - 可直接通过 GitHub Pages 体验
 - 桌面完整版源码保持私有，不在本仓库分发服务器配置与用户数据
 
+## 在线演示
+
+[打开“心海的旅行手记”](https://mislenin.github.io/kokomi-travel-journal/)
+
 ## 作品定位
 
 这是个人制作的非商业同人产品原型，用于学习、作品集展示和 AI 角色陪伴体验研究。项目与米哈游、HoYoverse 或 COGNOSPHERE 无官方关联，也未获得其认可或赞助。
